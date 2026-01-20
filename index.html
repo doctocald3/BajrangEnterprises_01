@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bajrang Enterprises</title>
+<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- EXISTING CSS (UNCHANGED) -->
+<link rel="stylesheet" href="style.css">
+
+<!-- Google Font (same as About page) -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- ✅ ONLY NAVBAR + ANIMATION CSS -->
+<style>
+/* ===== FONT APPLY ONLY ===== */
+body{font-family:'Poppins',sans-serif;}
+
+/* ===== NAVBAR FROM ABOUT PAGE ===== */
+header{
+  background:#0b132b;
+  padding:18px 0;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+header .container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+header nav a{
+  color:#fff;
+  margin-left:25px;
+  text-decoration:none;
+  font-weight:500;
+}
+header nav a:hover{
+  color:#ff8c00;
+  transition:.3s;
+}
+
+/* ===== HERO ANIMATION ONLY ===== */
+.hero h1{
+  animation:fadeDown 1s ease;
+}
+.hero p{
+  animation:fadeUp 1s ease;
+}
+
+/* ===== SECTION FADE ===== */
+.section{
+  animation:fadeUp 1s ease;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(40px);}
+  to{opacity:1;transform:translateY(0);}
+}
+@keyframes fadeDown{
+  from{opacity:0;transform:translateY(-40px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+/* ===== NAVBAR RESPONSIVE ===== */
+.menu-toggle{
+  display:none;
+  font-size:26px;
+  color:#fff;
+  cursor:pointer;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  header .container{
+    flex-wrap:wrap;
+  }
+
+  nav{
+    width:100%;
+    display:none;
+    flex-direction:column;
+    margin-top:15px;
+  }
+
+  nav a{
+    margin:10px 0;
+  }
+
+  .menu-toggle{
+    display:block;
+  }
+
+  nav.active{
+    display:flex;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <div class="logo">
+      <h2>Bajrang Enterprises</h2>
+      <span>Transforming Glass Into Art</span>
+    </div>
+
+    <!-- HAMBURGER -->
+    <div class="menu-toggle" id="menuToggle">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <nav id="navMenu">
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Premium Aluminium & Glass Solutions</h1>
+  <p>30+ Years of Excellence in Aluminium, Glass & Structural Work</p>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>About <span class="orange">Bajrang Enterprises</span></h2>
+    <center><p>
+      Bajrang Enterprises is a trusted and well-established name in aluminium
+      and glass fabrication industry since 1988.
+    </p>
+    <p>
+      Our expertise includes aluminium doors & windows, structural glazing,
+      ACP cladding and customized glass solutions.
+    </p></center>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Our <span class="orange">Services</span></h2>
+  <div class="container grid">
+    <div class="card">Structural & Curtain Wall Glazing</div>
+    <div class="card">Frameless Glass Doors & Partitions</div>
+    <div class="card">Aluminium Doors & Windows</div>
+    <div class="card">ACP Cladding & False Ceiling</div>
+    <div class="card">Commercial & Industrial Projects</div>
+    <div class="card">Government Approved Projects</div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Why <span class="orange">Choose Us</span></h2>
+  <div class="container grid">
+    <div class="card"><i class="fa-solid fa-check"></i>30+ Years Experience</div>
+    <div class="card"><i class="fa-solid fa-check"></i>High Quality Materials</div>
+    <div class="card"><i class="fa-solid fa-check"></i>Skilled Team</div>
+    <div class="card"><i class="fa-solid fa-check"></i>On-Time Delivery</div>
+    <div class="card"><i class="fa-solid fa-check"></i>Competitive Pricing</div>
+    <div class="card"><i class="fa-solid fa-check"></i>Customer Satisfaction</div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="cta-box">
+    <h2>Looking for Reliable Aluminium & Glass Work?</h2>
+    <p>Get in touch with us today for expert consultation.</p>
+    <a href="/contact" class="cta-btn">Get a Free Consultation</a>
+  </div>
+</section>
+
+<section class="contact-section">
+  <h2 class="section-title">Get In <span>Touch</span></h2>
+
+  <div class="contact-wrapper">
+
+    <!-- LEFT INFO -->
+    <div class="contact-info">
+      <h3>Office Details</h3>
+
+      <p><i class="fa-solid fa-location-dot"></i> Singhu Border, Kundli, Sonipat</p>
+      <p><i class="fa-solid fa-phone"></i> +91 9871088186</p>
+      <p><i class="fa-solid fa-phone"></i> +91 9891468186</p>
+      <p><i class="fa-solid fa-envelope"></i> bajrangenterprises7@gmail.com</p>
+      <p><i class="fa-solid fa-clock"></i> Mon – Sat : 9:00 AM – 7:00 PM</p>
+    </div>
+
+    <!-- RIGHT FORM -->
+    <div class="contact-form">
+      <h3>Send Us a Message</h3>
+
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button type="submit">Submit Inquiry</button>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- GOOGLE MAP -->
+  <div class="map-box">
+    <iframe 
+      src="https://www.google.com/maps?q=Singhu%20Border%20Kundli&output=embed"
+      width="100%" 
+      height="350" 
+      style="border:0;" 
+      loading="lazy">
+    </iframe>
+  </div>
+</section>
+<a href="https://wa.me/919871088186" class="whatsapp">WhatsApp</a>
+
+<footer>
+  © 2025 Bajrang Enterprises. All Rights Reserved.
+</footer>
+
+<script>
+  const toggle = document.getElementById("menuToggle");
+  const nav = document.getElementById("navMenu");
+
+  toggle.addEventListener("click", () => {
+    nav.classList.toggle("active");
+  });
+</script>
+
+</body>
+</html>

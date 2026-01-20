@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About Us | Bajrang Enterprises</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome for Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+/* ================= RESET ================= */
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+/* ================= BODY ================= */
+body{background:#f4f6f9;line-height:1.6;}
+
+/* ================= HEADER ================= */
+header{
+  background:#0b132b;
+  padding:18px 0;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.logo h2{color:#ff8c00;}
+nav a{color:#fff;margin-left:25px;text-decoration:none;font-weight:500;}
+nav a:hover{color:#f7941d;transition:0.3s;}
+
+/* ================= HERO ================= */
+.hero{
+  height:60vh;
+  background:linear-gradient(rgba(11,19,43,0.8),rgba(11,19,43,0.8)),
+  url('https://images.unsplash.com/photo-1581092795360-fd1ca04f0952') center/cover;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#fff;
+}
+.hero h1{font-size:42px;animation:fadeDown 1s ease;color: #f7941d;}
+.hero p{margin-top:10px;font-size:18px;animation:fadeUp 1s ease;}
+
+/* ================= SECTION ================= */
+.section{
+  padding:70px 10%;
+  background:#fff;
+  margin-bottom:30px;
+  border-radius:10px;
+  animation:fadeUp 1s ease;
+}
+.section h2{
+  text-align:center;
+  font-size:36px;
+  margin-bottom:40px;
+  color:#ff8c00;
+}
+.section h2 span{color:#ff8c00;}
+
+/* ================= GRID / CARDS ================= */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+}
+.card{
+  background:#0b132b;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 12px 25px rgba(0,0,0,0.2);}
+.card h3{color:#ff8c00;margin-bottom:12px;}
+
+/* ================= ICONS ================= */
+.card i{color:#ff8c00;margin-right:8px;}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(40px);}
+  to{opacity:1;transform:translateY(0);}
+}
+@keyframes fadeDown{
+  from{opacity:0;transform:translateY(-40px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+/* ================= FOOTER ================= */
+footer{
+  background:#0b132b;
+  color:white;
+  text-align:center;
+  padding:20px;
+  margin-top:30px;
+}
+
+/* ================= MOBILE ================= */
+@media(max-width:768px){
+  nav{flex-direction:column;}
+  .grid{grid-template-columns:1fr;}
+  .hero h1{font-size:30px;}
+}
+
+.card{
+  background:#0b132b;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+  transition:0.3s;
+  position:relative;
+  overflow:hidden;
+}
+
+/* ORANGE BOTTOM BORDER */
+.card::after{
+  content:'';
+  position:absolute;
+  left:0;
+  bottom:0;
+  width:100%;
+  height:4px;
+  background:#ff8c00;
+}
+
+/* ===== NAVBAR RESPONSIVE ===== */
+.menu-toggle{
+  display:none;
+  font-size:26px;
+  color:#fff;
+  cursor:pointer;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  header .container{
+    flex-wrap:wrap;
+  }
+
+  nav{
+    width:100%;
+    display:none;
+    flex-direction:column;
+    margin-top:15px;
+  }
+
+  nav a{
+    margin:10px 0;
+  }
+
+  .menu-toggle{
+    display:block;
+  }
+
+  nav.active{
+    display:flex;
+  }
+}
+
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+
+<header>
+  <div class="container">
+    <div class="logo">
+      <h2>Bajrang Enterprises</h2>
+      <span>Transforming Glass Into Art</span>
+    </div>
+
+    <!-- HAMBURGER -->
+    <div class="menu-toggle" id="menuToggle">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <nav id="navMenu">
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <h1>About Bajrang Enterprises</h1>
+    <p>Over 30 Years of Excellence in Aluminium & Glass Solutions</p>
+  </div>
+</section>
+
+<!-- ABOUT US CONTENT -->
+<section class="section">
+  <h2>Who We Are</h2>
+  <p>
+    Bajrang Enterprises is a trusted and well-established name in the aluminium 
+    and glass industry, delivering premium quality solutions for residential, 
+    commercial, and industrial projects since 1988. Founded with a vision to 
+    provide superior craftsmanship, we have successfully completed numerous projects 
+    with precision and reliability.
+  </p>
+</section>
+
+<section class="section">
+  <h2>Our Journey</h2>
+  <p>
+    Starting from a small fabrication unit, we have grown into a leading aluminium 
+    and glass solutions provider with decades of experience. Our focus on quality, 
+    skilled workforce, and modern techniques has helped us complete hundreds of 
+    successful projects.
+  </p>
+</section>
+
+<section class="section">
+  <h2>Our Services</h2>
+  <div class="grid">
+    <div class="card" style="color: white;"><i class="fa-solid fa-check"></i>Aluminium Doors & Windows</div>
+    <div class="card" style="color: white;"><i class="fa-solid fa-check"></i>Structural Glazing</div>
+    <div class="card" style="color: white;"><i class="fa-solid fa-check"></i>ACP Cladding</div>
+    <div class="card" style="color: white;"><i class="fa-solid fa-check"></i>Glass Partitions & Office Cabins</div>
+    <div class="card" style="color: white;"><i class="fa-solid fa-check"></i>Sliding Windows & Doors</div>
+    <div class="card" style="color: white;"><i class="fa-solid fa-check"></i>Toughened Glass Work</div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Why Choose Us</h2>
+  <div class="grid">
+    <div class="card" style="color: white;"><i class="fa-solid fa-check"></i>30+ Years of Industry Experience</div>
+    <div class="card" style="color: white;"><i class="fa-solid fa-check"></i>Skilled & Experienced Workforce</div>
+    <div class="card" style="color: white;"><i class="fa-solid fa-check"></i>High-Quality Materials</div>
+    <div class="card" style="color: white;"><i class="fa-solid fa-check"></i>Modern Tools & Techniques</div>
+    <div class="card" style="color: white;"><i class="fa-solid fa-check"></i>Timely Project Completion</div>
+    <div class="card" style="color: white;"><i class="fa-solid fa-check"></i>Competitive Pricing</div>
+    <div class="card" style="color: white;"><i class="fa-solid fa-check"></i>Customer Satisfaction Guaranteed</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2025 Bajrang Enterprises | All Rights Reserved
+</footer>
+
+<script>
+  const toggle = document.getElementById("menuToggle");
+  const nav = document.getElementById("navMenu");
+
+  toggle.addEventListener("click", () => {
+    nav.classList.toggle("active");
+  });
+</script>
+
+
+</body>
+</html>
